@@ -1,0 +1,17 @@
+For the perfect hashing, It is used by typing 32 integers that are seperated by a space, and then a
+letter at the very end, then clicking enter in the terminal. A brief description of my work is that I created
+A class for buckets that are each hashed by a random universal hashing function of a and b. I then hash those
+values into a table size that is the number per bucket squared. I counted the bucket by using a method that calculated
+the value and then added it to a counter. It hashes each bucket until there is no collission, and I made an array of
+67 seperate buckets. 67 is the table size. I scanned the ints that were inputted, and it stops when the next value is
+not an integer.
+
+For the Cuckoo hashing it is used by putting 32 integers into the int keys array in main. A brief description of my
+ work is that I created a seperate static class for building the 2 tables that were each size 67. After this,
+ In the cuckoo class, I created 2 tables and made a hash method that took the value for the key in the parameter
+ and tried to put it in the 2 tables. Using boolean, it would bounce the values back and forth between the two tables
+ until all keys found a spot.
+
+ For hopscotch hashing, I created the same table format as before, and then I hashed values into it using linear probing
+ I stopped when it was not able to be hashed after 3 inputs, and then I created a bitmap that identified the indexes
+ correlating to each value of the bucket. It is used by putting 32 integers into the int keys array in main.
